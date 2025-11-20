@@ -1,0 +1,10 @@
+zones:
+  shelf_a:
+    min: [0.0, 0.0]
+    max: [1.0, 0.6]
+  shelf_b:
+    min: [1.1, 0.0]
+    max: [2.0, 0.6]
+  supply_bin:
+    min: [0.0, -0.8]
+    max: [1.0, -0.1]

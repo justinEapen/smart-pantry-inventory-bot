@@ -1,0 +1,37 @@
+Visualization Manager:
+  Class: ""
+  Displays:
+    - Class: rviz_default_plugins/Grid
+      Enabled: true
+      Name: Grid
+    - Class: rviz_default_plugins/RobotModel
+      Enabled: true
+      Name: Robot
+      Robot Description: robot_description
+    - Class: rviz_default_plugins/Path
+      Enabled: false
+      Name: Planned Path
+      Topic: /plan
+    - Class: rviz_default_plugins/TF
+      Enabled: true
+      Name: TF
+    - Class: rviz_default_plugins/MarkerArray
+      Enabled: true
+      Name: Detected Items
+      Topic: /detected_items_markers
+  Global Options:
+    Fixed Frame: map
+  Name: InventoryDashboard
+  Tools:
+    - Class: rviz_default_plugins/Interact
+    - Class: rviz_default_plugins/MoveCamera
+    - Class: rviz_default_plugins/Select
+  Visualization Time: 0
+  Views:
+    - Class: rviz_default_plugins/Orbit
+      Distance: 2.5
+      Focal Point:
+        X: 0
+        Y: 0
+        Z: 0
+

@@ -1,0 +1,9 @@
+builtin_interfaces/Time stamp
+string label
+uint32 count
+string zone_id
+float32 confidence
+float32 mean_x
+float32 mean_y
+float32 mean_z
+string source

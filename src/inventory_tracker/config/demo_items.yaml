@@ -1,0 +1,26 @@
+items:
+  - label: cereal_box
+    zone_hint: shelf_a
+    confidence: 0.92
+    period_sec: 1.8
+    jitter_sec: 0.4
+    x_range: [0.2, 0.9]
+    y_range: [0.1, 0.5]
+    z_range: [0.9, 1.1]
+  - label: soup_can
+    zone_hint: shelf_b
+    confidence: 0.88
+    period_sec: 2.4
+    jitter_sec: 0.3
+    x_range: [1.2, 1.8]
+    y_range: [0.1, 0.5]
+    z_range: [0.6, 0.8]
+  - label: spare_parts_bin
+    zone_hint: supply_bin
+    confidence: 0.8
+    period_sec: 3.0
+    jitter_sec: 0.5
+    x_range: [0.1, 0.8]
+    y_range: [-0.7, -0.2]
+    z_range: [0.4, 0.5]
+
